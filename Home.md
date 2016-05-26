@@ -1,17 +1,21 @@
 #Welcome to the ng-forum wiki!
 
-Most of the stuff are explained on the README here. To run this please do
+Most of the stuff are explained on the README here. 
+
+#How to run project
+
 ```
 $npm install
 $npm install bower -g
 $bower install
 ```
 
+#Common Errors
 If you get Errors like npm not defined or something you need to install node. 
 
 ##Installing Node on Linux:
 
-###Debian Distros:
+###Debian Distro(Includes RedHat , Kali Linux, And other forms of Debian):
 ```
 $sudo apt-get install npm
 ```
