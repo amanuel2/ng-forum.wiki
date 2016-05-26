@@ -1,0 +1,37 @@
+#Welcome to the ng-forum wiki!
+
+Most of the stuff are explained on the README here. To run this please do
+```
+$npm install
+$npm install bower -g
+$bower install
+```
+
+If you get Errors like npm not defined or something you need to install node. 
+
+Installing Node on Linux:
+
+Debian Distros:
+```
+$sudo apt-get install npm
+```
+
+##Debian 7 or before:
+
+```
+$ sudo apt-get install python g++ make
+$ wget http://nodejs.org/dist/node-latest.tar.gz
+$ tar xvfvz node-latest.tar.gz
+$ cd node-v0.10.21 (replace a version with your own)
+$ ./configure
+$ make
+$ sudo make install
+```
+
+##Ubuntu or Mint
+```
+$ sudo apt-get install npm
+$ sudo ln -s /usr/bin/nodejs /usr/bin/node
+```
+
+Any other questions please request an issue, if not listed in README.
