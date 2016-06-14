@@ -14,7 +14,7 @@ You can see you have the three back ticks, then your langauge name. for example 
 
 
 
-```
+```javascript
       ```javascript
       var x = "Hello World"
       console.log(x)
