@@ -4,10 +4,12 @@ Most of the stuff are explained on the README here.
 
 ##How to run project
 
-```
-$npm install
-$npm install bower -g
-$bower install
+```shell
+$ npm install # Install Npm Dependencies
+$ npm install bower -g #If You dont have Bower.
+$ bower install # Install Bower Dependencies
+$ npm install gulp -g  #If you dont have Gulp.
+$ gulp serve # To Serve Files
 ```
 
 ##Common Errors
